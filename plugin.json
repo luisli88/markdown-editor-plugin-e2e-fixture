@@ -1,0 +1,7 @@
+{
+  "name": "E2E Fixture Plugin",
+  "version": "1.0.0",
+  "type": "block",
+  "blockLanguage": "e2efixture",
+  "main": "main.js"
+}
